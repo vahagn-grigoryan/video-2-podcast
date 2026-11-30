@@ -8,6 +8,23 @@
     <itunes:image href="https://vahagn-grigoryan.github.io/video-2-podcast/fireship-cover-2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The biggest launch in gaming history has one major flaw...</title>
+      <description>Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/
+
+GTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in.
+
+Want more Fireship?
+
+🗞️ Newsletter: https://bytes.dev
+🧠 Courses: https://fireship.dev</description>
+      <pubDate>Mon, 30 Nov 2026 20:34:51 +0000</pubDate>
+      <guid isPermaLink="false">Me_NU5PI8Vk</guid>
+      <link>https://www.youtube.com/watch?v=Me_NU5PI8Vk</link>
+      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-Me_NU5PI8Vk/Me_NU5PI8Vk.m4a" length="5949877" type="audio/x-m4a"/>
+      <itunes:duration>368</itunes:duration>
+      <itunes:author>Fireship</itunes:author>
+    </item>
+    <item>
       <title>The wild world of tech in 2027...</title>
       <description>Get 67% off VPS hosting with Hostinger's Black Friday sale. Use code FIRESHIP for an extra discount - https://hostinger.com/fireship
 
@@ -73,23 +90,6 @@ Want more Fireship?
       <link>https://www.youtube.com/watch?v=rMaMe32qQkA</link>
       <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-rMaMe32qQkA/rMaMe32qQkA.m4a" length="5407702" type="audio/x-m4a"/>
       <itunes:duration>334</itunes:duration>
-      <itunes:author>Fireship</itunes:author>
-    </item>
-    <item>
-      <title>The only software that didn’t break this week...</title>
-      <description>Use all your coding agents side by side in one IDE with JetBrains Air: https://jb.gg/https://jb.gg/JetBrainsAir-in-IDEs
-
-Solid 2.0 is the framework's first major release in over five years. Why should you care? Let's dive in.
-
-Want more Fireship?
-
-🗞️ Newsletter: https://bytes.dev
-🧠 Courses: https://fireship.dev</description>
-      <pubDate>Thu, 19 Nov 2026 17:40:33 +0000</pubDate>
-      <guid isPermaLink="false">Qxor6jpfSiU</guid>
-      <link>https://www.youtube.com/watch?v=Qxor6jpfSiU</link>
-      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-Qxor6jpfSiU/Qxor6jpfSiU.m4a" length="5392639" type="audio/x-m4a"/>
-      <itunes:duration>333</itunes:duration>
       <itunes:author>Fireship</itunes:author>
     </item>
   </channel>
