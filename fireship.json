@@ -1,5 +1,17 @@
 [
   {
+    "id": "_uakNjlJ718",
+    "title": "Did AI just crack the 49 year old math that secures the internet?",
+    "description": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description\n\nThe internet spent last weekend convinced Anthropic had secretly cracked RSA. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
+    "author": "Fireship",
+    "image": "https://i.ytimg.com/vi_webp/_uakNjlJ718/maxresdefault.webp",
+    "duration": 316,
+    "published": "2026-12-02T19:53:19+00:00",
+    "size": 5117345,
+    "url": "https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-_uakNjlJ718/_uakNjlJ718.m4a",
+    "source": "https://www.youtube.com/watch?v=_uakNjlJ718"
+  },
+  {
     "id": "Me_NU5PI8Vk",
     "title": "The biggest launch in gaming history has one major flaw...",
     "description": "Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/\n\nGTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
@@ -46,17 +58,5 @@
     "size": 4382565,
     "url": "https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-jP9yjEDlc4k/jP9yjEDlc4k.m4a",
     "source": "https://www.youtube.com/watch?v=jP9yjEDlc4k"
-  },
-  {
-    "id": "rMaMe32qQkA",
-    "title": "If you’ve deployed anything since 2015, I have bad news...",
-    "description": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-1\n\nHackers hijacked 178 major websites through Optimizely, a single Base64 string took over Java servers, and a 10-year-old Nginx bug put 225 million websites at risk, all in three days. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
-    "author": "Fireship",
-    "image": "https://i.ytimg.com/vi_webp/rMaMe32qQkA/maxresdefault.webp",
-    "duration": 334,
-    "published": "2026-11-20T19:49:02+00:00",
-    "size": 5407702,
-    "url": "https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-rMaMe32qQkA/rMaMe32qQkA.m4a",
-    "source": "https://www.youtube.com/watch?v=rMaMe32qQkA"
   }
 ]

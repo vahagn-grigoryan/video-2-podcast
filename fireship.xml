@@ -8,6 +8,23 @@
     <itunes:image href="https://vahagn-grigoryan.github.io/video-2-podcast/fireship-cover-2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Did AI just crack the 49 year old math that secures the internet?</title>
+      <description>See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&amp;utm_medium=paid_video&amp;utm_campaign=fireship_sponsorship&amp;utm_content=video_description
+
+The internet spent last weekend convinced Anthropic had secretly cracked RSA. Let's dive in.
+
+Want more Fireship?
+
+🗞️ Newsletter: https://bytes.dev
+🧠 Courses: https://fireship.dev</description>
+      <pubDate>Wed, 02 Dec 2026 19:53:19 +0000</pubDate>
+      <guid isPermaLink="false">_uakNjlJ718</guid>
+      <link>https://www.youtube.com/watch?v=_uakNjlJ718</link>
+      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-_uakNjlJ718/_uakNjlJ718.m4a" length="5117345" type="audio/x-m4a"/>
+      <itunes:duration>316</itunes:duration>
+      <itunes:author>Fireship</itunes:author>
+    </item>
+    <item>
       <title>The biggest launch in gaming history has one major flaw...</title>
       <description>Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/
 
@@ -73,23 +90,6 @@ Want more Fireship?
       <link>https://www.youtube.com/watch?v=jP9yjEDlc4k</link>
       <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-jP9yjEDlc4k/jP9yjEDlc4k.m4a" length="4382565" type="audio/x-m4a"/>
       <itunes:duration>271</itunes:duration>
-      <itunes:author>Fireship</itunes:author>
-    </item>
-    <item>
-      <title>If you’ve deployed anything since 2015, I have bad news...</title>
-      <description>Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&amp;utm_medium=sponsor&amp;utm_campaign=fireship&amp;utm_content=fireship-1
-
-Hackers hijacked 178 major websites through Optimizely, a single Base64 string took over Java servers, and a 10-year-old Nginx bug put 225 million websites at risk, all in three days. Let's dive in.
-
-Want more Fireship?
-
-🗞️ Newsletter: https://bytes.dev
-🧠 Courses: https://fireship.dev</description>
-      <pubDate>Fri, 20 Nov 2026 19:49:02 +0000</pubDate>
-      <guid isPermaLink="false">rMaMe32qQkA</guid>
-      <link>https://www.youtube.com/watch?v=rMaMe32qQkA</link>
-      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-rMaMe32qQkA/rMaMe32qQkA.m4a" length="5407702" type="audio/x-m4a"/>
-      <itunes:duration>334</itunes:duration>
       <itunes:author>Fireship</itunes:author>
     </item>
   </channel>
