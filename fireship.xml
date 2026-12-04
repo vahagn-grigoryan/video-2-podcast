@@ -8,6 +8,23 @@
     <itunes:image href="https://vahagn-grigoryan.github.io/video-2-podcast/fireship-cover-2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>I tried Amazon's new open-weight model... can it beat China?</title>
+      <description>Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship
+
+Amazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alternative to Chinese models like Kimi. Let's see if it's actually good.
+
+Want more Fireship?
+
+🗞️ Newsletter: https://bytes.dev
+🧠 Courses: https://fireship.dev</description>
+      <pubDate>Fri, 04 Dec 2026 16:48:06 +0000</pubDate>
+      <guid isPermaLink="false">jB7dhzsucMs</guid>
+      <link>https://www.youtube.com/watch?v=jB7dhzsucMs</link>
+      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-jB7dhzsucMs/jB7dhzsucMs.m4a" length="5601370" type="audio/x-m4a"/>
+      <itunes:duration>346</itunes:duration>
+      <itunes:author>Fireship</itunes:author>
+    </item>
+    <item>
       <title>Did AI just crack the 49 year old math that secures the internet?</title>
       <description>See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&amp;utm_medium=paid_video&amp;utm_campaign=fireship_sponsorship&amp;utm_content=video_description
 
@@ -73,23 +90,6 @@ Want more Fireship?
       <link>https://www.youtube.com/watch?v=Jatwf_XOncE</link>
       <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-Jatwf_XOncE/Jatwf_XOncE.m4a" length="5324260" type="audio/x-m4a"/>
       <itunes:duration>329</itunes:duration>
-      <itunes:author>Fireship</itunes:author>
-    </item>
-    <item>
-      <title>Opus just lost to the last company you'd expect...</title>
-      <description>Railway is the smoothest way to deploy software: https://railway.com/?referralCode=fireship
-
-Google just dropped Gemini 4 Neon, a mid tier model that somehow outscores its own three week old flagship. Let's break it down.
-
-Want more Fireship?
-
-🗞️ Newsletter: https://bytes.dev
-🧠 Courses: https://fireship.dev</description>
-      <pubDate>Mon, 23 Nov 2026 19:14:30 +0000</pubDate>
-      <guid isPermaLink="false">jP9yjEDlc4k</guid>
-      <link>https://www.youtube.com/watch?v=jP9yjEDlc4k</link>
-      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-jP9yjEDlc4k/jP9yjEDlc4k.m4a" length="4382565" type="audio/x-m4a"/>
-      <itunes:duration>271</itunes:duration>
       <itunes:author>Fireship</itunes:author>
     </item>
   </channel>

@@ -1,5 +1,17 @@
 [
   {
+    "id": "jB7dhzsucMs",
+    "title": "I tried Amazon's new open-weight model... can it beat China?",
+    "description": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship\n\nAmazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alternative to Chinese models like Kimi. Let's see if it's actually good.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
+    "author": "Fireship",
+    "image": "https://i.ytimg.com/vi_webp/jB7dhzsucMs/maxresdefault.webp",
+    "duration": 346,
+    "published": "2026-12-04T16:48:06+00:00",
+    "size": 5601370,
+    "url": "https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-jB7dhzsucMs/jB7dhzsucMs.m4a",
+    "source": "https://www.youtube.com/watch?v=jB7dhzsucMs"
+  },
+  {
     "id": "_uakNjlJ718",
     "title": "Did AI just crack the 49 year old math that secures the internet?",
     "description": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description\n\nThe internet spent last weekend convinced Anthropic had secretly cracked RSA. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
@@ -46,17 +58,5 @@
     "size": 5324260,
     "url": "https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-Jatwf_XOncE/Jatwf_XOncE.m4a",
     "source": "https://www.youtube.com/watch?v=Jatwf_XOncE"
-  },
-  {
-    "id": "jP9yjEDlc4k",
-    "title": "Opus just lost to the last company you'd expect...",
-    "description": "Railway is the smoothest way to deploy software: https://railway.com/?referralCode=fireship\n\nGoogle just dropped Gemini 4 Neon, a mid tier model that somehow outscores its own three week old flagship. Let's break it down.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
-    "author": "Fireship",
-    "image": "https://i.ytimg.com/vi_webp/jP9yjEDlc4k/maxresdefault.webp",
-    "duration": 271,
-    "published": "2026-11-23T19:14:30+00:00",
-    "size": 4382565,
-    "url": "https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-jP9yjEDlc4k/jP9yjEDlc4k.m4a",
-    "source": "https://www.youtube.com/watch?v=jP9yjEDlc4k"
   }
 ]
