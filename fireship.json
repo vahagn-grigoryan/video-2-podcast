@@ -1,5 +1,17 @@
 [
   {
+    "id": "ICptdNWO4S0",
+    "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+    "description": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
+    "author": "Fireship",
+    "image": "https://i.ytimg.com/vi_webp/ICptdNWO4S0/maxresdefault.webp",
+    "duration": 380,
+    "published": "2026-12-07T20:21:17+00:00",
+    "size": 6144757,
+    "url": "https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-ICptdNWO4S0/ICptdNWO4S0.m4a",
+    "source": "https://www.youtube.com/watch?v=ICptdNWO4S0"
+  },
+  {
     "id": "jB7dhzsucMs",
     "title": "I tried Amazon's new open-weight model... can it beat China?",
     "description": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship\n\nAmazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alternative to Chinese models like Kimi. Let's see if it's actually good.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
@@ -46,17 +58,5 @@
     "size": 11266896,
     "url": "https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-sPGzM3ktJVE/sPGzM3ktJVE.m4a",
     "source": "https://www.youtube.com/watch?v=sPGzM3ktJVE"
-  },
-  {
-    "id": "Jatwf_XOncE",
-    "title": "17 million lines of AI slop just cracked a 167-year-old math problem...",
-    "description": "Start a free 14-day CodeRabbit Explain trial, no credit card required: https://coderabbit.link/fireship-012\n\nA 41 day conversation with Claude just spat out 17 million lines of Lean that claim to prove the Riemann Hypothesis, the most famous unsolved problem in math. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
-    "author": "Fireship",
-    "image": "https://i.ytimg.com/vi_webp/Jatwf_XOncE/maxresdefault.webp",
-    "duration": 329,
-    "published": "2026-11-25T17:19:51+00:00",
-    "size": 5324260,
-    "url": "https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-Jatwf_XOncE/Jatwf_XOncE.m4a",
-    "source": "https://www.youtube.com/watch?v=Jatwf_XOncE"
   }
 ]

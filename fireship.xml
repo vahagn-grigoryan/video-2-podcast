@@ -8,6 +8,23 @@
     <itunes:image href="https://vahagn-grigoryan.github.io/video-2-podcast/fireship-cover-2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>PHP's biggest defender just rebuilt his life's work in Rust...</title>
+      <description>Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013
+
+Taylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.
+
+Want more Fireship?
+
+🗞️ Newsletter: https://bytes.dev
+🧠 Courses: https://fireship.dev</description>
+      <pubDate>Mon, 07 Dec 2026 20:21:17 +0000</pubDate>
+      <guid isPermaLink="false">ICptdNWO4S0</guid>
+      <link>https://www.youtube.com/watch?v=ICptdNWO4S0</link>
+      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-ICptdNWO4S0/ICptdNWO4S0.m4a" length="6144757" type="audio/x-m4a"/>
+      <itunes:duration>380</itunes:duration>
+      <itunes:author>Fireship</itunes:author>
+    </item>
+    <item>
       <title>I tried Amazon's new open-weight model... can it beat China?</title>
       <description>Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship
 
@@ -73,23 +90,6 @@ Want more Fireship?
       <link>https://www.youtube.com/watch?v=sPGzM3ktJVE</link>
       <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-sPGzM3ktJVE/sPGzM3ktJVE.m4a" length="11266896" type="audio/x-m4a"/>
       <itunes:duration>697</itunes:duration>
-      <itunes:author>Fireship</itunes:author>
-    </item>
-    <item>
-      <title>17 million lines of AI slop just cracked a 167-year-old math problem...</title>
-      <description>Start a free 14-day CodeRabbit Explain trial, no credit card required: https://coderabbit.link/fireship-012
-
-A 41 day conversation with Claude just spat out 17 million lines of Lean that claim to prove the Riemann Hypothesis, the most famous unsolved problem in math. Let's dive in.
-
-Want more Fireship?
-
-🗞️ Newsletter: https://bytes.dev
-🧠 Courses: https://fireship.dev</description>
-      <pubDate>Wed, 25 Nov 2026 17:19:51 +0000</pubDate>
-      <guid isPermaLink="false">Jatwf_XOncE</guid>
-      <link>https://www.youtube.com/watch?v=Jatwf_XOncE</link>
-      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-Jatwf_XOncE/Jatwf_XOncE.m4a" length="5324260" type="audio/x-m4a"/>
-      <itunes:duration>329</itunes:duration>
       <itunes:author>Fireship</itunes:author>
     </item>
   </channel>
