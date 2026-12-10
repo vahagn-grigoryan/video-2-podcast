@@ -8,6 +8,23 @@
     <itunes:image href="https://vahagn-grigoryan.github.io/video-2-podcast/fireship-cover-2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Anthropic's mathematician is hiding his work from OpenAI...</title>
+      <description>Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&amp;utm_medium=sponsor&amp;utm_campaign=fireship&amp;utm_content=fireship-2
+
+Anthropic mathematician Levent Alpoge says he and Claude just solved eight more famous math problems, including the abc conjecture and the Skolem problem. Let's dive in.
+
+Want more Fireship?
+
+🗞️ Newsletter: https://bytes.dev
+🧠 Courses: https://fireship.dev</description>
+      <pubDate>Wed, 09 Dec 2026 22:22:11 +0000</pubDate>
+      <guid isPermaLink="false">UiZvk0CbId4</guid>
+      <link>https://www.youtube.com/watch?v=UiZvk0CbId4</link>
+      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-UiZvk0CbId4/UiZvk0CbId4.m4a" length="4917292" type="audio/x-m4a"/>
+      <itunes:duration>304</itunes:duration>
+      <itunes:author>Fireship</itunes:author>
+    </item>
+    <item>
       <title>PHP's biggest defender just rebuilt his life's work in Rust...</title>
       <description>Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013
 
@@ -73,23 +90,6 @@ Want more Fireship?
       <link>https://www.youtube.com/watch?v=Me_NU5PI8Vk</link>
       <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-Me_NU5PI8Vk/Me_NU5PI8Vk.m4a" length="5949877" type="audio/x-m4a"/>
       <itunes:duration>368</itunes:duration>
-      <itunes:author>Fireship</itunes:author>
-    </item>
-    <item>
-      <title>The wild world of tech in 2027...</title>
-      <description>Get 67% off VPS hosting with Hostinger's Black Friday sale. Use code FIRESHIP for an extra discount - https://hostinger.com/fireship
-
-The junior dev job is dead, open source is drowning in slop, and npm install is a gamble. Here are 10 trends every dev needs to watch in 2027 to avoid the permanent underclass.
-
-Want more Fireship?
-
-🗞️ Newsletter: https://bytes.dev
-🧠 Courses: https://fireship.dev</description>
-      <pubDate>Fri, 27 Nov 2026 16:08:25 +0000</pubDate>
-      <guid isPermaLink="false">sPGzM3ktJVE</guid>
-      <link>https://www.youtube.com/watch?v=sPGzM3ktJVE</link>
-      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-sPGzM3ktJVE/sPGzM3ktJVE.m4a" length="11266896" type="audio/x-m4a"/>
-      <itunes:duration>697</itunes:duration>
       <itunes:author>Fireship</itunes:author>
     </item>
   </channel>
