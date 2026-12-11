@@ -8,6 +8,23 @@
     <itunes:image href="https://vahagn-grigoryan.github.io/video-2-podcast/fireship-cover-2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>The company that guards your secrets just lost its own...</title>
+      <description>Macroscope Murmur lets you run dozens of agents in parallel without babysitting them: https://macroscope.com/?utm_source=fireship#murmur
+
+A rogue branch pushed by HashiCorp's own bot leaked secrets from Vault and 11 other repos in minutes, and six days later HCP Terraform is still offline with no word on when it's coming back... Let's dive in.
+
+Want more Fireship?
+
+🗞️ Newsletter: https://bytes.dev
+🧠 Courses: https://fireship.dev</description>
+      <pubDate>Fri, 11 Dec 2026 18:08:20 +0000</pubDate>
+      <guid isPermaLink="false">JQ9DVTD6fGw</guid>
+      <link>https://www.youtube.com/watch?v=JQ9DVTD6fGw</link>
+      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-JQ9DVTD6fGw/JQ9DVTD6fGw.m4a" length="4838417" type="audio/x-m4a"/>
+      <itunes:duration>299</itunes:duration>
+      <itunes:author>Fireship</itunes:author>
+    </item>
+    <item>
       <title>Anthropic's mathematician is hiding his work from OpenAI...</title>
       <description>Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&amp;utm_medium=sponsor&amp;utm_campaign=fireship&amp;utm_content=fireship-2
 
@@ -73,23 +90,6 @@ Want more Fireship?
       <link>https://www.youtube.com/watch?v=_uakNjlJ718</link>
       <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-_uakNjlJ718/_uakNjlJ718.m4a" length="5117345" type="audio/x-m4a"/>
       <itunes:duration>316</itunes:duration>
-      <itunes:author>Fireship</itunes:author>
-    </item>
-    <item>
-      <title>The biggest launch in gaming history has one major flaw...</title>
-      <description>Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/
-
-GTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in.
-
-Want more Fireship?
-
-🗞️ Newsletter: https://bytes.dev
-🧠 Courses: https://fireship.dev</description>
-      <pubDate>Mon, 30 Nov 2026 20:34:51 +0000</pubDate>
-      <guid isPermaLink="false">Me_NU5PI8Vk</guid>
-      <link>https://www.youtube.com/watch?v=Me_NU5PI8Vk</link>
-      <enclosure url="https://github.com/vahagn-grigoryan/video-2-podcast/releases/download/ep-Me_NU5PI8Vk/Me_NU5PI8Vk.m4a" length="5949877" type="audio/x-m4a"/>
-      <itunes:duration>368</itunes:duration>
       <itunes:author>Fireship</itunes:author>
     </item>
   </channel>
